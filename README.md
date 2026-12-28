@@ -1,29 +1,23 @@
 # GEORGEL Cancer Foundation
 
-[Visit the foundation’s website](https://www.georgelcancerfoundation.org/)
+[Published website](https://www.georgelcancerfoundation.org/)
 
-If you missed one of the foundation’s outreach programmes, you can browse the gallery, read about the visit and find out how to get involved.
+This branch is a design preview. Opening it locally does not update GitHub Pages. The existing domain and the original photographs are unchanged.
 
-I built and maintain this website for GEORGEL Cancer Foundation. I used HTML, CSS and JavaScript for the layout, mobile menu, slideshow and photo gallery. Visitors can filter the gallery by activity and open individual photographs with their captions.
+## Preview
 
-## Working on the site
+Open `index.html` in a browser, or run `python3 -m http.server 8000 --bind 127.0.0.1` from the repository root and visit [the local site](http://127.0.0.1:8000/). No build or package installation is needed.
 
-The page, styles and scripts are in `index.html`. The photographs are in `img/` and the project root. Check paths before moving or renaming files. The gallery uses each photograph twice, once in the card and once in the enlarged view.
+## Where to make updates
 
-Run this command from the repository root and open [the local preview](http://127.0.0.1:8000/).
+- `index.html` contains the homepage and four manually selected photographs.
+- `about.html` contains the foundation’s story, mission, founder and trustees.
+- `programmes.html` covers support, screening, awareness and strategic objectives.
+- `gallery.html` holds the original 62 entries. Check both the thumbnail and enlarged photo when editing a caption or path.
+- `news.html` covers World Cancer Day and Pink October.
+- `involved.html` lists ways to help and the foundation’s partners.
+- `contact.html` opens the visitor’s own email or phone app. There is no form service.
+- `donate.html` contains the existing direct transfer instructions. No online payments are processed.
+- `foundation.css` contains the original palette and shared section styles. `design.css` contains the new layout. `site.js` handles navigation, gallery controls and the image viewer.
 
-```sh
-python3 -m http.server 8000 --bind 127.0.0.1
-```
-
-There is no build step. Google Fonts and Font Awesome load from external sites. The email link opens the visitor’s email application. The site does not store or send messages.
-
-## Before publishing
-
-- Preview changes on a separate branch. Check navigation on a phone and a desktop, including the About Us links.
-- Try each gallery filter. Open the new photos, compare their captions and close the viewer with Escape.
-- Check the contact links without sending a message. Verify any new external links with the foundation.
-- Leave `CNAME` unchanged unless a domain change has been agreed. Confirm any changes to donation information, contact details, policy text or photo permissions with the foundation.
-- After publishing, check the changed sections on the live domain.
-
-Please ask the foundation before reusing any of its photographs or text.
+Keep navigation and footer changes consistent across pages. Test the mobile menu, photo captions, gallery filters, keyboard controls and old section links before publishing. Get the foundation’s approval for changes to content, photo use, contact or donation details. Keep the CNAME file unchanged unless the domain changes.
